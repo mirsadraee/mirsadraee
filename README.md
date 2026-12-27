@@ -84,22 +84,18 @@ Welcome to my GitHub page! A short Intro:
   <a href="https://www.raspberrypi.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" alt="Raspberry Pi" height="50" /></a>
 </div>
 
-## GitHub Stats
+## Github Stats
+<table><tr><td valign="top" width="50%">
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mirsadraee&show_icons=true&count_private=true&hide_border=true" align="center" />
+</div>
+</td><td valign="top" width="50%">
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirsadraee&hide_border=true" align="center" />
+</div>
+</td></tr></table>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=mirsadraee&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" />
-      </div>
-    </td>
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirsadraee&hide_border=true" alt="Top languages" />
-      </div>
-    </td>
-  </tr>
-</table>
+
 
 ## Blog Views
 
