@@ -1,82 +1,105 @@
+## Hi 👋, I'm Alireza!
+
+<a href="https://github.com/mirsadraee" target="_blank">
+  <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="margin-bottom: 5px;" />
+</a>
+<a href="https://linkedin.com/in/mirsadraee" target="_blank">
+  <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin-bottom: 5px;" />
+</a>
+
+Welcome to my GitHub page! A short Intro:
+
+- PhD in Mechanical Engineering from the University of Stuttgart, with expertise in Thermodynamics and Thermal Engineering.
+- Research & Development Engineer with 10+ years of experience in the automotive industry.
+- Currently specializing in the development of Thermomanagement Control Systems for BEVs.
+- Proficient in developing complete thermal system models and coolant/refrigerant circuits models for BEVs.
+- Skilled in development of cross-domain modeling and simulation tools (e.g., MATLAB Simulink, GT-Suite, CarMaker, ModelConnect, and COMSOL Multiphysics).
+- Proficient in Azure Cloud DevOps, Data Science and Data Analytics, CI/CD pipelines & ETL.
+- GitHub page showcases coding projects, open-source contributions, and valuable resources.
+
+## I am currently working on ...
+
+- 🔭 Thermomanagement of electric vehicles topics.
+- 🌱 Chemical Process Engineering topics.
+- ⚡ Data Science, AI, and ML topics.
+- ❓ Ask me about anything related to technologies!
+
+## Languages and Tools
+
+- **Simulation, Engineering & Controls:** MATLAB, Simulink, GT-Suite, CarMaker, ModelConnect, COMSOL Multiphysics, LaTeX, Arduino, Raspberry Pi
+- **Programming & Scripting:** Python, JavaScript, C#, Bash, PowerShell, Swift, HTML5, Bootstrap, jQuery
+- **Cloud, DevOps & OS:** Microsoft Azure, Azure DevOps, Docker, Kubernetes, Terraform, Jenkins, Git, GitHub, GitLab, Bitbucket, Linux, Xcode, Visual Studio, VS Code, XAMPP
+- **Data, Databases & BI:** Jupyter, PyTorch, TensorFlow, Keras, OpenCV, MySQL, MongoDB, Power BI, Tableau, Hadoop
+- **Web, Apps & Design:** Flask, Django, .NET, WordPress, Figma, Adobe XD, Blender, Selenium
+
 <div align="center">
-
-<svg width="100%" height="150" viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alireza Mirsadraee, PhD — BEV Thermal Control, Simulation, Cloud & ML">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b132b" />
-      <stop offset="55%" stop-color="#1c2541" />
-      <stop offset="100%" stop-color="#0f766e" />
-    </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#2dd4bf" />
-      <stop offset="100%" stop-color="#f59e0b" />
-    </linearGradient>
-  </defs>
-  <rect width="900" height="150" rx="14" fill="url(#bgGrad)" />
-  <circle cx="810" cy="28" r="78" fill="#38bdf8" opacity="0.08" />
-  <circle cx="745" cy="128" r="95" fill="#2dd4bf" opacity="0.08" />
-  <rect x="36" y="122" width="828" height="3" rx="2" fill="url(#accentLine)" />
-  <text x="42" y="58" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">
-    Alireza Mirsadraee, PhD
-  </text>
-  <text x="42" y="88" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">
-    Thermodynamics &amp; Thermal Engineering · BEV Thermal Control Systems · Cross-Domain Simulation · Azure &amp; ML
-  </text>
-  <text x="42" y="111" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-    Stuttgart, DE · 10+ yrs Automotive R&amp;D · github.com/mirsadraee
-  </text>
-</svg>
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/mirsadraee-GitHub-0f172a?style=flat-square&logo=github&logoColor=white)](https://github.com/mirsadraee)
-[![LinkedIn](https://img.shields.io/badge/mirsadraee-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mirsadraee)
-[![Views](https://komarev.com/ghpvc/?username=mirsadraee&label=Profile%20Views&color=0f766e&style=flat-square)](https://github.com/mirsadraee)
-
+  <a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>
+  <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>
+  <a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>
+  <a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>
+  <a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>
+  <a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>
+  <a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>
+  <a href="https://www.jenkins.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jenkins-icon.svg" alt="Jenkins" height="50" /></a>
+  <a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>
+  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" alt="C#" height="50" /></a>
+  <a href="https://opencv.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/opencv-icon.svg" alt="OpenCV" height="50" /></a>
+  <a href="https://www.blender.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/blender_community_badge_white.svg" alt="Blender" height="50" /></a>
+  <a href="https://www.adobe.com/in/products/xd.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" height="50" /></a>
+  <a href="https://keras.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/keras.png" alt="Keras" height="50" /></a>
+  <a href="https://powerbi.microsoft.com/en-us/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power BI" height="50" /></a>
+  <a href="https://wordpress.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="50" /></a>
+  <a href="https://hadoop.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_hadoop-icon.svg" alt="Hadoop" height="50" /></a>
+  <a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>
+  <a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="50" /></a>
+  <a href="https://www.latex-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/latex.png" alt="LaTeX" height="50" /></a>
+  <a href="https://jquery.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="50" /></a>
+  <a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="50" /></a>
+  <a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="GitLab" height="50" /></a>
+  <a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>
+  <a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="PyTorch" height="50" /></a>
+  <a href="https://azure.microsoft.com/en-in/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" height="50" /></a>
+  <a href="https://bitbucket.org" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg" alt="Bitbucket" height="50" /></a>
+  <a href="https://www.matlab.com" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" height="50" /></a>
+  <a href="https://visualstudio.microsoft.com" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" height="50" /></a>
+  <a href="https://code.visualstudio.com" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" height="50" /></a>
+  <a href="https://jupyter.org" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="50" /></a>
+  <a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" height="50" /></a>
+  <a href="https://www.terraform.io/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" height="50" /></a>
+  <a href="https://developer.apple.com/swift/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Swift" height="50" /></a>
+  <a href="https://apps.apple.com/de/app/xcode/id497799835?mt=12" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" alt="Xcode" height="50" /></a>
+  <a href="https://www.selenium.dev/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" alt="Selenium" height="50" /></a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" height="50" /></a>
+  <a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" height="50" /></a>
+  <a href="https://dotnet.microsoft.com/download/dotnet-framework" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dot-net-original-wordmark.svg" alt=".NET" height="50" /></a>
+  <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>
+  <a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="50" /></a>
+  <a href="https://www.djangoproject.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/django-original.svg" alt="Django" height="50" /></a>
+  <a href="https://www.arduino.cc/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/arduino.png" alt="Arduino" height="50" /></a>
+  <a href="https://www.raspberrypi.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" alt="Raspberry Pi" height="50" /></a>
 </div>
 
-> R&D Engineer with **10+ years in the automotive industry** and a **PhD in Mechanical Engineering (University of Stuttgart)**, specializing in BEV thermal management control systems, coolant/refrigerant circuit modeling, cross-domain simulation, and Azure data/ML pipelines.
+## GitHub Stats
 
-<br/>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <div align="center">
+        <img src="https://github-readme-stats.vercel.app/api?username=mirsadraee&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" />
+      </div>
+    </td>
+    <td valign="top" width="50%">
+      <div align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirsadraee&hide_border=true" alt="Top languages" />
+      </div>
+    </td>
+  </tr>
+</table>
 
-<svg width="100%" height="78" viewBox="0 0 900 78" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Pillars">
-  <rect x="0" y="4" width="214" height="70" rx="10" fill="#0f172a" stroke="#1e293b" />
-  <text x="16" y="30" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">01 · THERMAL &amp; CONTROLS</text>
-  <text x="16" y="53" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">BEV Loops &amp; Control Logic</text>
+## Blog Views
 
-  <rect x="228" y="4" width="214" height="70" rx="10" fill="#0f172a" stroke="#1e293b" />
-  <text x="244" y="30" fill="#2dd4bf" font-family="ui-monospace, monospace" font-size="11" font-weight="700">02 · SIMULATION</text>
-  <text x="244" y="53" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Simulink · GT-Suite · COMSOL</text>
-
-  <rect x="456" y="4" width="214" height="70" rx="10" fill="#0f172a" stroke="#1e293b" />
-  <text x="472" y="30" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="11" font-weight="700">03 · CLOUD &amp; DEVOPS</text>
-  <text x="472" y="53" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Azure · CI/CD · ETL · K8s</text>
-
-  <rect x="684" y="4" width="216" height="70" rx="10" fill="#0f172a" stroke="#1e293b" />
-  <text x="700" y="30" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11" font-weight="700">04 · DATA &amp; ML</text>
-  <text x="700" y="53" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Python · PyTorch · TensorFlow</text>
-</svg>
-
-## Core Capabilities
-
-| Domain | Focus & Tooling |
-| :--- | :--- |
-| **Thermal & Controls** | BEV thermal management control systems, full thermal system models, coolant & refrigerant circuit models, thermodynamics |
-| **Simulation & HIL/SiL** | MATLAB, Simulink, GT-Suite, CarMaker, ModelConnect, COMSOL Multiphysics, LaTeX, Arduino, Raspberry Pi |
-| **Cloud & DevOps** | Microsoft Azure, Azure DevOps, CI/CD, ETL, Docker, Kubernetes, Terraform, Jenkins, Git, GitHub, GitLab, Bitbucket, Linux, Bash, PowerShell |
-| **Data, AI & ML** | Python, Jupyter, PyTorch, TensorFlow, Keras, OpenCV, MySQL, MongoDB, Power BI, Tableau, Hadoop |
-| **Software & Design** | JavaScript, C#, Swift, HTML5, Bootstrap, jQuery, Flask, Django, .NET, Xcode, Visual Studio, VS Code, XAMPP, WordPress, Selenium, Figma, Adobe XD, Blender |
-
-## Current Focus
-
-- 🔭 **BEV Thermal Management** — Control architectures and multi-domain system/circuit models
-- 🌱 **Chemical Process Engineering** — Thermodynamics, transport phenomena, and process modeling
-- ⚡ **Data Science, AI & ML** — Analytics workflows, ETL pipelines, and applied ML
-- ❓ **Open Technical Dialogue** — Happy to discuss simulation, controls, cloud tooling, and engineering workflows
-
-## Explore & Connect
-
-- [Repositories](https://github.com/mirsadraee?tab=repositories) — Coding projects, notebooks, and engineering resources
-- [Starred Projects](https://github.com/mirsadraee?tab=stars) — Tools and references I track
-- [Contribution Activity](https://github.com/mirsadraee) — Public commits and profile history
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=mirsadraee&style=flat-square" alt="Profile views" />
+</div>
