@@ -26,7 +26,7 @@ Welcome to my GitHub page! A short Intro:
 
 ## Languages and Tools
 
-- **Simulation, Engineering & Controls:** MATLAB, Simulink, GT-Suite, CarMaker, ModelConnect, COMSOL Multiphysics, LaTeX, Arduino, Raspberry Pi
+- **Simulation, Engineering & Controls:** MATLAB, Simulink, Simscape, GT-Suite, CarMaker, ModelConnect, COMSOL Multiphysics, LaTeX, Arduino, Raspberry Pi, ANSYS CFX
 - **Programming & Scripting:** Python, JavaScript, C#, Bash, PowerShell, Swift, HTML5, Bootstrap, jQuery
 - **Cloud, DevOps & OS:** Microsoft Azure, Azure DevOps, Docker, Kubernetes, Terraform, Jenkins, Git, GitHub, GitLab, Bitbucket, Linux, Xcode, Visual Studio, VS Code, XAMPP
 - **Data, Databases & BI:** Jupyter, PyTorch, TensorFlow, Keras, OpenCV, MySQL, MongoDB, Power BI, Tableau, Hadoop
@@ -81,22 +81,8 @@ Welcome to my GitHub page! A short Intro:
   <a href="https://www.raspberrypi.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/raspberrypi.png" alt="Raspberry Pi" height="50" /></a>
 </div>
 
-## GitHub Stats
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=mirsadraee&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" />
-      </div>
-    </td>
-    <td valign="top" width="50%">
-      <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirsadraee&hide_border=true" alt="Top languages" />
-      </div>
-    </td>
-  </tr>
-</table>
+## Activity
+View my [public repositories](https://github.com/mirsadraee?tab=repositories), [starred projects](https://github.com/mirsadraee?tab=stars), and [contribution history](https://github.com/mirsadraee).
 
 ## Blog Views
 
